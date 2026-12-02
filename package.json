@@ -1,0 +1,19 @@
+{
+  "name": "machine-registry-ocr",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test",
+    "demo": "npm run build && node scripts/demo.mjs"
+  },
+  "dependencies": {
+    "tesseract.js": "6.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": { "node": ">=20" }
+}
